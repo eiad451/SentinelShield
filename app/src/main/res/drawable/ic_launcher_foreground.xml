@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Shield -->
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="M54,12L20,28v20c0,18.3 8.4,35.2 24,44l10,5.5l10,-5.5c15.6,-8.8 24,-25.7 24,-44V28L54,12z" />
+    <!-- Shield inner -->
+    <path
+        android:fillColor="#1A1A2E"
+        android:pathData="M54,18L26,31v17c0,15.5 7.1,29.8 20,37.5L54,90l8,-4.5c12.9,-7.7 20,-22 20,-37.5V31L54,18z" />
+    <!-- Eye -->
+    <path
+        android:fillColor="#00BCD4"
+        android:pathData="M54,48m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,48m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- Check mark -->
+    <path
+        android:fillColor="#4CAF50"
+        android:pathData="M44,55l-4,-4l-6,6l10,10l18,-18l-6,-6z" />
+</vector>

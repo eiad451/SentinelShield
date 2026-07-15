@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SentinelShield</string>
+    <string name="accessibility_desc">SentinelShield uses Accessibility Service to monitor app behavior in real-time, detect malicious activities, and protect your device from threats. All data is processed locally and never shared.</string>
+    <string name="notification_channel_protection">الحماية الفورية</string>
+    <string name="notification_channel_alerts">تنبيهات التهديدات</string>
+    <string name="notification_channel_scan">فحص التطبيقات</string>
+    <string name="shield_active">🛡️ الدرع نشط — جهازك آمن</string>
+    <string name="threat_detected">🚨 تم اكتشاف تهديد!</string>
+    <string name="consent_title">تفعيل الحماية المتقدمة</string>
+    <string name="consent_body">للحصول على حماية كاملة، يحتاج SentinelShield إلى بعض الصلاحيات. هل توافق على تفعيل الحماية القصوى؟</string>
+</resources>
